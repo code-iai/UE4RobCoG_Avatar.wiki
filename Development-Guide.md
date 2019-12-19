@@ -4,7 +4,7 @@ The code base is originally taken from the **dev-env** branch of the RobCog Repo
 
 # General Development Schema
 * A general schema to work with git can be found here: https://nvie.com/posts/a-successful-git-branching-model/. We've been inspired by that.
-* **Do not touch the master and dev-env branch**
+* **Do not touch the master branch**
 * We usually work on two branches:
   * avatar: This is considered as the "master" branch of the Avatar functionality. It's branched from the "dev-env" branch of the RobCog Repo. This branch should **always** be stable and presentable.
   * avatar-develop:  Here you can develop new features which should be compilable but might still contain some bugs. avatar-develop is branched from avatar and regulary merged with avatar when new, stable features are ready.
