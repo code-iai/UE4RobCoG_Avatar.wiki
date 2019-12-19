@@ -26,12 +26,3 @@ Since maps can not be merged easily, we have to share the same main map. Some gu
 * Don't directly use the map from the RobCoG repository, but rather make a copy of that and work from there. This is especially important for UE4 Updates, where changes in the map might happen.
 The copy should be in the Content Browser of Unreal, not in your file manager/explorer! Otherwise you get an error that your asset is not unique.
 * If you only want to experiment with certain features that touch a map file, consider making a copy of a map for your experiments.
-
-# Using Splines for Path Following
-This is meant for the AI controlled Avatar. The following is a short tutorial on how to properly setup Splines so they can be used for path following.
-* To add a Spline into the level just go to ```Content/ThirdPersonCPP/Blueprints/AI_BP``` into the Content Browser and drag and drop the _LevelSpline_ class as many times as you need Splines in the level.
-* To create a path with the Spline first go into the level, select the corresponding spline and drag it to the initial desired location (normally at floor level). Then to define the path, drag the next point to the next desired location. If you need more points right click the latest point and select ```Duplicate spline point``` and then you can drag this to the next desired location. To modify the curves you can move the red squares that appear on every point's tangents. 
-* Finally go into the Detail's section of your Spline and add a Tag (Without any space in the Name) to this Actor. You will specify this Tag Name in the ```follow <Spline Name>``` command for your  AI controlled Avatar.
-* Considerations:
-  * When executing the ```follow <Spline Name>``` command the Avatar will be moved to the location on the Spline that is closest to its current location. So make sure to place and call for Splines in a sequential and continuous manner based on the immediately previous Avatar's location.
-  * After finishing a Path the Avatar will be glued to the Spline for 2 seconds. This will give you room for running _turn in place_ animations without deviating from the final point. So make sure to run these animations right after finishing a path unless a minor deviation from the final point is not important in your scenario.
