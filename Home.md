@@ -1,4 +1,4 @@
-Welcome to the RobCoG + Avatar wiki!
+Welcome to the RobCoG + UIAIAvatar wiki!
 
 * [[Development Guide]]
 * [Avatar ROS Interface](https://github.com/code-iai/UIAIAvatar/wiki/Avatar-ROS-Interface)
