@@ -1,4 +1,3 @@
-# Development Guide Intro
 This page outlines some general advice on how to work with this repository.
 Working with multiple people on a UE4 project that might also incorporate updates from https://github.com/robcog-iai/RobCoG , special care has to be taken.
 The code base is originally taken from the **dev-env** branch of the RobCog Repo. To bootstrap *this* repository, we basically copied the master and dev-env branch from the original RobCog Repo in here and started from that.
