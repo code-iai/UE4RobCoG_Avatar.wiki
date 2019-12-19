@@ -21,24 +21,6 @@ git submodule update --init --recursive
 git checkout avatar #to check out the stable branch or:
 git checkout avatar-develop # if you want to develop new features
 ```
-# Using the ROS integration
-## Setting up the UE4 Project
-To use UROSBridge from multiple Actors while preserving only one instance of the ROSBridgeHandler, we use a special GameInstance class. This GameInstance will also keep configuration parameters that might be specific to your PC, for example where your rosbridge is running. 
-
-To set the GameInstance up, please follow this documentation: https://github.com/robcog-iai/UROSBridge/blob/master/Documentation/HandlerInGameInstance.md .
-
-**Warning: When you create the GameInstance Blueprint, please call it "MyROSGameInstance" and put it into Content/ThirdPersonCPP/Blueprints to comply with the settings in the repo.**
-
-## Messages for the Avatar on the ROS-side
-The necessary service and message definitions to interface the Avatar are located in the following repo: https://github.com/code-iai/iai_avatar_msgs .
-Please clone this repo into the src/ folder of your catkin workspace and build it.
-
-## Starting the ROS processes
-When you've finished all the steps mentioned above, you still have to start the necessary ROS processes before hitting Play in UE4.
-On your ROS machine, please start a rosbridge with:
-```
-roslaunch rosbridge_server rosbridge_websocket.launch
-```
 # Maps in UE4
 Since maps can not be merged easily, we have to share the same main map. Some guidelines on that:
 * Don't directly use the map from the RobCoG repository, but rather make a copy of that and work from there. This is especially important for UE4 Updates, where changes in the map might happen.
