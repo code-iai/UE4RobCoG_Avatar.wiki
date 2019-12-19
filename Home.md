@@ -1,0 +1,6 @@
+Welcome to the RobCoG + Avatar wiki!
+
+* [[Development Guide]]
+* [Avatar ROS Interface](https://github.com/code-iai/UIAIAvatar/wiki/Avatar-ROS-Interface)
+* [Input Mappings](https://github.com/code-iai/UIAIAvatar/wiki/Input-Mappings)
+* [Console Commands](https://github.com/code-iai/UIAIAvatar/wiki/Console-Commands)
