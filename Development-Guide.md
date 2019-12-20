@@ -14,11 +14,24 @@ The code base is originally taken from the **master** branch of the robcog-iai/R
 Before you get started, make sure that you have git lfs installed and activated: https://git-lfs.github.com/
 After you've done that, simply clone this repository and check out the avatar branch:
 ```
-#git lfs install # Optional, if you just started with git lfs
-git clone --recursive git@github.com:code-iai/RobCog.git # or use git clone --recurse-submodules when using git version >=2.1.3
-git submodule update --init --recursive
-git checkout avatar #to check out the stable branch or:
-git checkout avatar-develop # if you want to develop new features
+ # Optional, if you just started with git lfs
+  git lfs install                                         
+
+ # To check out the stable branch:
+  git clone --recursive -b avatar git@github.com:code-iai/RobCog.git UE4Avatar 
+
+ # If you want to develop new features:
+  git clone --recursive -b avatar-develop git@github.com:code-iai/RobCoG.git UE4Avatar
+
+ # Or not in one line:
+  git clone https://github.com/code-iai/RobCoG.git UE4Avatar
+  git submodule update --init --recursive
+  git checkout < avatar | avatar-develop >
+
+ # In case your sub-modules did not checkout with previous commands:
+  git submodule foreach git checkout master  # Be careful you may not want all your sub-modules on their master branch
+                                             # For example if you want to develop on the UIAIAvatar please do an extra 
+                                             # checkout there to avatar-dev
 ```
 # Maps in UE4
 Since maps can not be merged easily, we have to share the same main map. Some guidelines on that:
